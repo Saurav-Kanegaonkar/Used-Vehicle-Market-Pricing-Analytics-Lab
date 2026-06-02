@@ -1,0 +1,26 @@
+entity_id,entity_name,segment,priority_score,avg_risk_score,avg_quality_score,estimated_impact
+VEH011,Vehicle listing 11,Watch,103.24,50.5,80.7,920862
+VEH010,Vehicle listing 10,Core,92.86,47.7,80.7,799417
+VEH030,Vehicle listing 30,Watch,89.99,50.2,82.0,743253
+VEH031,Vehicle listing 31,Watch,89.50,50.5,78.9,720292
+VEH005,Vehicle listing 5,Strategic,88.65,50.3,80.4,716284
+VEH014,Vehicle listing 14,Growth,88.65,50.0,79.9,716458
+VEH003,Vehicle listing 3,Growth,86.35,51.3,78.7,667928
+VEH001,Vehicle listing 1,Core,84.33,51.9,80.3,641650
+VEH017,Vehicle listing 17,Strategic,84.27,50.8,81.6,656690
+VEH028,Vehicle listing 28,Strategic,82.86,49.6,81.1,644799
+VEH006,Vehicle listing 6,Growth,82.29,49.9,80.0,629343
+VEH004,Vehicle listing 4,Core,81.79,52.6,81.6,605885
+VEH015,Vehicle listing 15,Growth,80.18,53.2,79.4,568877
+VEH012,Vehicle listing 12,Growth,79.44,53.0,81.3,568647
+VEH035,Vehicle listing 35,Core,78.69,53.8,79.9,545033
+VEH019,Vehicle listing 19,Strategic,78.55,49.7,80.6,581484
+VEH008,Vehicle listing 8,Core,78.06,53.0,81.0,547874
+VEH007,Vehicle listing 7,Watch,77.89,53.9,80.0,532880
+VEH023,Vehicle listing 23,Growth,77.13,52.6,81.8,542179
+VEH024,Vehicle listing 24,Strategic,76.24,52.1,78.7,519369
+VEH025,Vehicle listing 25,Core,75.64,47.6,81.2,561531
+VEH002,Vehicle listing 2,Strategic,74.82,48.4,80.8,541819
+VEH020,Vehicle listing 20,Strategic,73.88,50.3,81.5,514859
+VEH034,Vehicle listing 34,Growth,72.73,46.3,83.3,541129
+VEH033,Vehicle listing 33,Strategic,71.64,52.1,80.0,460744

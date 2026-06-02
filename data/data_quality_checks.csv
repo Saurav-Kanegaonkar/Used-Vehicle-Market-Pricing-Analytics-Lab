@@ -1,0 +1,121 @@
+check_id,vehicle_id,issue_type,severity,source_system,quality_score,next_step
+DQ001,VIN066,duplicate listing,High,VIN decode,87.0,Confirm whether auction and retail records point to the same unit
+DQ002,VIN025,missing option package,Medium,VIN decode,82.4,Request option detail before pricing premium trim
+DQ003,VIN012,regional price outlier,Medium,auction feed,81.0,Check comparable units in adjacent regions
+DQ004,VIN062,condition grade conflict,High,vehicle history feed,86.0,Review photos and sale announcement before using condition adjustment
+DQ005,VIN049,trim decode mismatch,Low,VIN decode,88.2,Compare decoded VIN trim against listing title and option package
+DQ006,VIN018,condition grade conflict,Medium,retail listing scrape,92.2,Review photos and sale announcement before using condition adjustment
+DQ007,VIN021,trim decode mismatch,Low,vehicle history feed,83.2,Compare decoded VIN trim against listing title and option package
+DQ008,VIN010,condition grade conflict,Medium,vehicle history feed,85.0,Review photos and sale announcement before using condition adjustment
+DQ009,VIN043,trim decode mismatch,Medium,auction feed,78.3,Compare decoded VIN trim against listing title and option package
+DQ010,VIN039,trim decode mismatch,High,retail listing scrape,81.8,Compare decoded VIN trim against listing title and option package
+DQ011,VIN083,duplicate listing,High,retail listing scrape,92.9,Confirm whether auction and retail records point to the same unit
+DQ012,VIN078,duplicate listing,Medium,VIN decode,97.8,Confirm whether auction and retail records point to the same unit
+DQ013,VIN025,condition grade conflict,Low,vehicle history feed,82.4,Review photos and sale announcement before using condition adjustment
+DQ014,VIN092,duplicate listing,Medium,auction feed,91.5,Confirm whether auction and retail records point to the same unit
+DQ015,VIN031,trim decode mismatch,Medium,auction feed,90.8,Compare decoded VIN trim against listing title and option package
+DQ016,VIN042,missing option package,Medium,vehicle history feed,84.8,Request option detail before pricing premium trim
+DQ017,VIN096,mileage anomaly,High,retail listing scrape,81.9,Validate odometer against auction run sheet and history record
+DQ018,VIN042,missing option package,High,VIN decode,84.8,Request option detail before pricing premium trim
+DQ019,VIN074,missing option package,Medium,retail listing scrape,91.8,Request option detail before pricing premium trim
+DQ020,VIN002,trim decode mismatch,Low,vehicle history feed,85.1,Compare decoded VIN trim against listing title and option package
+DQ021,VIN053,regional price outlier,Medium,VIN decode,88.3,Check comparable units in adjacent regions
+DQ022,VIN039,regional price outlier,Medium,vehicle history feed,81.8,Check comparable units in adjacent regions
+DQ023,VIN076,regional price outlier,High,vehicle history feed,81.8,Check comparable units in adjacent regions
+DQ024,VIN050,mileage anomaly,High,auction feed,85.6,Validate odometer against auction run sheet and history record
+DQ025,VIN046,trim decode mismatch,Medium,vehicle history feed,84.0,Compare decoded VIN trim against listing title and option package
+DQ026,VIN054,regional price outlier,High,vehicle history feed,84.9,Check comparable units in adjacent regions
+DQ027,VIN063,condition grade conflict,Low,retail listing scrape,94.6,Review photos and sale announcement before using condition adjustment
+DQ028,VIN066,trim decode mismatch,Low,vehicle history feed,87.0,Compare decoded VIN trim against listing title and option package
+DQ029,VIN065,mileage anomaly,Medium,auction feed,84.4,Validate odometer against auction run sheet and history record
+DQ030,VIN035,mileage anomaly,Medium,auction feed,87.2,Validate odometer against auction run sheet and history record
+DQ031,VIN071,mileage anomaly,Low,vehicle history feed,81.9,Validate odometer against auction run sheet and history record
+DQ032,VIN073,duplicate listing,High,retail listing scrape,86.5,Confirm whether auction and retail records point to the same unit
+DQ033,VIN053,duplicate listing,Medium,VIN decode,88.3,Confirm whether auction and retail records point to the same unit
+DQ034,VIN020,missing option package,Medium,VIN decode,87.9,Request option detail before pricing premium trim
+DQ035,VIN063,condition grade conflict,Medium,retail listing scrape,94.6,Review photos and sale announcement before using condition adjustment
+DQ036,VIN030,condition grade conflict,Low,VIN decode,87.9,Review photos and sale announcement before using condition adjustment
+DQ037,VIN018,trim decode mismatch,High,VIN decode,92.2,Compare decoded VIN trim against listing title and option package
+DQ038,VIN095,trim decode mismatch,Medium,vehicle history feed,97.5,Compare decoded VIN trim against listing title and option package
+DQ039,VIN081,trim decode mismatch,Low,VIN decode,80.8,Compare decoded VIN trim against listing title and option package
+DQ040,VIN034,mileage anomaly,High,retail listing scrape,92.5,Validate odometer against auction run sheet and history record
+DQ041,VIN030,mileage anomaly,Medium,auction feed,87.9,Validate odometer against auction run sheet and history record
+DQ042,VIN080,trim decode mismatch,High,VIN decode,78.9,Compare decoded VIN trim against listing title and option package
+DQ043,VIN042,condition grade conflict,Low,retail listing scrape,84.8,Review photos and sale announcement before using condition adjustment
+DQ044,VIN056,mileage anomaly,Low,retail listing scrape,87.7,Validate odometer against auction run sheet and history record
+DQ045,VIN096,trim decode mismatch,Medium,VIN decode,81.9,Compare decoded VIN trim against listing title and option package
+DQ046,VIN054,missing option package,Medium,vehicle history feed,84.9,Request option detail before pricing premium trim
+DQ047,VIN015,condition grade conflict,Medium,vehicle history feed,95.0,Review photos and sale announcement before using condition adjustment
+DQ048,VIN031,mileage anomaly,Medium,auction feed,90.8,Validate odometer against auction run sheet and history record
+DQ049,VIN023,condition grade conflict,Low,VIN decode,89.8,Review photos and sale announcement before using condition adjustment
+DQ050,VIN071,mileage anomaly,High,auction feed,81.9,Validate odometer against auction run sheet and history record
+DQ051,VIN087,condition grade conflict,Medium,retail listing scrape,92.0,Review photos and sale announcement before using condition adjustment
+DQ052,VIN001,missing option package,High,vehicle history feed,87.2,Request option detail before pricing premium trim
+DQ053,VIN090,mileage anomaly,Low,vehicle history feed,86.4,Validate odometer against auction run sheet and history record
+DQ054,VIN061,condition grade conflict,High,retail listing scrape,89.5,Review photos and sale announcement before using condition adjustment
+DQ055,VIN082,condition grade conflict,Medium,vehicle history feed,89.8,Review photos and sale announcement before using condition adjustment
+DQ056,VIN049,condition grade conflict,Medium,retail listing scrape,88.2,Review photos and sale announcement before using condition adjustment
+DQ057,VIN095,missing option package,High,vehicle history feed,97.5,Request option detail before pricing premium trim
+DQ058,VIN054,missing option package,Medium,vehicle history feed,84.9,Request option detail before pricing premium trim
+DQ059,VIN064,condition grade conflict,Medium,retail listing scrape,82.9,Review photos and sale announcement before using condition adjustment
+DQ060,VIN084,trim decode mismatch,Low,VIN decode,80.3,Compare decoded VIN trim against listing title and option package
+DQ061,VIN020,duplicate listing,Low,auction feed,87.9,Confirm whether auction and retail records point to the same unit
+DQ062,VIN008,trim decode mismatch,Medium,auction feed,91.2,Compare decoded VIN trim against listing title and option package
+DQ063,VIN065,trim decode mismatch,Medium,VIN decode,84.4,Compare decoded VIN trim against listing title and option package
+DQ064,VIN079,missing option package,Medium,auction feed,89.9,Request option detail before pricing premium trim
+DQ065,VIN042,mileage anomaly,Medium,auction feed,84.8,Validate odometer against auction run sheet and history record
+DQ066,VIN033,trim decode mismatch,High,VIN decode,94.0,Compare decoded VIN trim against listing title and option package
+DQ067,VIN013,missing option package,Medium,VIN decode,91.7,Request option detail before pricing premium trim
+DQ068,VIN040,missing option package,High,retail listing scrape,89.8,Request option detail before pricing premium trim
+DQ069,VIN016,trim decode mismatch,Medium,vehicle history feed,91.0,Compare decoded VIN trim against listing title and option package
+DQ070,VIN089,regional price outlier,Low,auction feed,96.7,Check comparable units in adjacent regions
+DQ071,VIN061,trim decode mismatch,Medium,vehicle history feed,89.5,Compare decoded VIN trim against listing title and option package
+DQ072,VIN005,missing option package,High,auction feed,90.9,Request option detail before pricing premium trim
+DQ073,VIN008,duplicate listing,Low,VIN decode,91.2,Confirm whether auction and retail records point to the same unit
+DQ074,VIN083,regional price outlier,High,retail listing scrape,92.9,Check comparable units in adjacent regions
+DQ075,VIN033,condition grade conflict,Low,vehicle history feed,94.0,Review photos and sale announcement before using condition adjustment
+DQ076,VIN073,regional price outlier,Low,auction feed,86.5,Check comparable units in adjacent regions
+DQ077,VIN084,duplicate listing,Medium,retail listing scrape,80.3,Confirm whether auction and retail records point to the same unit
+DQ078,VIN015,regional price outlier,Low,vehicle history feed,95.0,Check comparable units in adjacent regions
+DQ079,VIN007,regional price outlier,Low,VIN decode,91.4,Check comparable units in adjacent regions
+DQ080,VIN063,missing option package,Medium,retail listing scrape,94.6,Request option detail before pricing premium trim
+DQ081,VIN020,missing option package,Medium,auction feed,87.9,Request option detail before pricing premium trim
+DQ082,VIN004,mileage anomaly,Medium,vehicle history feed,95.5,Validate odometer against auction run sheet and history record
+DQ083,VIN068,duplicate listing,Medium,VIN decode,85.9,Confirm whether auction and retail records point to the same unit
+DQ084,VIN052,condition grade conflict,Medium,vehicle history feed,84.8,Review photos and sale announcement before using condition adjustment
+DQ085,VIN056,condition grade conflict,Low,retail listing scrape,87.7,Review photos and sale announcement before using condition adjustment
+DQ086,VIN023,trim decode mismatch,High,VIN decode,89.8,Compare decoded VIN trim against listing title and option package
+DQ087,VIN041,duplicate listing,Medium,VIN decode,83.3,Confirm whether auction and retail records point to the same unit
+DQ088,VIN004,duplicate listing,Medium,retail listing scrape,95.5,Confirm whether auction and retail records point to the same unit
+DQ089,VIN056,trim decode mismatch,Medium,VIN decode,87.7,Compare decoded VIN trim against listing title and option package
+DQ090,VIN082,missing option package,Medium,VIN decode,89.8,Request option detail before pricing premium trim
+DQ091,VIN066,trim decode mismatch,Medium,retail listing scrape,87.0,Compare decoded VIN trim against listing title and option package
+DQ092,VIN001,duplicate listing,High,vehicle history feed,87.2,Confirm whether auction and retail records point to the same unit
+DQ093,VIN084,condition grade conflict,Medium,VIN decode,80.3,Review photos and sale announcement before using condition adjustment
+DQ094,VIN066,duplicate listing,High,retail listing scrape,87.0,Confirm whether auction and retail records point to the same unit
+DQ095,VIN042,trim decode mismatch,Medium,vehicle history feed,84.8,Compare decoded VIN trim against listing title and option package
+DQ096,VIN026,mileage anomaly,Medium,vehicle history feed,90.7,Validate odometer against auction run sheet and history record
+DQ097,VIN023,duplicate listing,Medium,VIN decode,89.8,Confirm whether auction and retail records point to the same unit
+DQ098,VIN006,condition grade conflict,Medium,retail listing scrape,85.8,Review photos and sale announcement before using condition adjustment
+DQ099,VIN039,mileage anomaly,High,retail listing scrape,81.8,Validate odometer against auction run sheet and history record
+DQ100,VIN002,trim decode mismatch,Medium,VIN decode,85.1,Compare decoded VIN trim against listing title and option package
+DQ101,VIN085,mileage anomaly,Medium,VIN decode,94.1,Validate odometer against auction run sheet and history record
+DQ102,VIN022,regional price outlier,Low,retail listing scrape,85.4,Check comparable units in adjacent regions
+DQ103,VIN029,duplicate listing,Low,VIN decode,81.9,Confirm whether auction and retail records point to the same unit
+DQ104,VIN089,mileage anomaly,Medium,vehicle history feed,96.7,Validate odometer against auction run sheet and history record
+DQ105,VIN056,trim decode mismatch,Medium,retail listing scrape,87.7,Compare decoded VIN trim against listing title and option package
+DQ106,VIN082,condition grade conflict,Medium,auction feed,89.8,Review photos and sale announcement before using condition adjustment
+DQ107,VIN025,condition grade conflict,Medium,auction feed,82.4,Review photos and sale announcement before using condition adjustment
+DQ108,VIN090,mileage anomaly,Medium,VIN decode,86.4,Validate odometer against auction run sheet and history record
+DQ109,VIN001,missing option package,Low,VIN decode,87.2,Request option detail before pricing premium trim
+DQ110,VIN066,trim decode mismatch,Low,auction feed,87.0,Compare decoded VIN trim against listing title and option package
+DQ111,VIN019,mileage anomaly,Medium,VIN decode,91.2,Validate odometer against auction run sheet and history record
+DQ112,VIN041,mileage anomaly,Medium,retail listing scrape,83.3,Validate odometer against auction run sheet and history record
+DQ113,VIN047,condition grade conflict,Medium,VIN decode,87.0,Review photos and sale announcement before using condition adjustment
+DQ114,VIN036,missing option package,Medium,VIN decode,90.0,Request option detail before pricing premium trim
+DQ115,VIN067,missing option package,Medium,VIN decode,88.3,Request option detail before pricing premium trim
+DQ116,VIN045,condition grade conflict,Medium,VIN decode,89.8,Review photos and sale announcement before using condition adjustment
+DQ117,VIN042,condition grade conflict,Medium,vehicle history feed,84.8,Review photos and sale announcement before using condition adjustment
+DQ118,VIN018,regional price outlier,Low,retail listing scrape,92.2,Check comparable units in adjacent regions
+DQ119,VIN032,trim decode mismatch,Medium,retail listing scrape,91.3,Compare decoded VIN trim against listing title and option package
+DQ120,VIN063,duplicate listing,Medium,vehicle history feed,94.6,Confirm whether auction and retail records point to the same unit

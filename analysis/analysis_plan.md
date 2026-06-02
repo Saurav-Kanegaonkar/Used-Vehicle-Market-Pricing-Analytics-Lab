@@ -1,6 +1,7 @@
 # Analysis Plan
 
-1. Aggregate daily metrics at vehicle listing grain.
-2. Join events and action candidates to find high-risk operating segments.
-3. Rank the queue by risk, quality, and estimated impact.
-4. Convert the top issues into stakeholder-ready recommendations.
+1. Build a vehicle-level market file with year, make, model, trim, mileage, condition, region, auction channel, MSRP, wholesale value, retail ask, and source quality fields.
+2. Estimate transparent residual value using age, mileage, condition, region, channel, and demand adjustments.
+3. Compare observed wholesale and retail signals against the modeled residual estimate and price-to-market ratio.
+4. Rank records for analyst review when valuation variance, auction softness, above-market ask, or source quality issues appear.
+5. Summarize segment trends, auction observations, and data quality exceptions into a report-ready workbench.

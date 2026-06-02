@@ -1,0 +1,161 @@
+observation_id,observation_date,vehicle_id,lane,channel,run_count,sold_count,observed_wholesale,guide_wholesale,variance_to_guide,note
+AUC001,2026-04-18,VIN044,fleet,online auction,46,10,34200,32500,1700,clean units drew stronger conversion than rough units
+AUC002,2026-05-24,VIN041,repo,fleet lane,33,24,41900,42900,-1000,online lane showed wider price dispersion
+AUC003,2026-05-28,VIN066,fleet,online auction,23,29,34600,35600,-1000,clean units drew stronger conversion than rough units
+AUC004,2026-01-06,VIN049,rental,physical auction,20,16,38100,35200,2900,clean units drew stronger conversion than rough units
+AUC005,2026-03-13,VIN023,dealer consignment,dealer-to-dealer,8,25,21800,23500,-1700,online lane showed wider price dispersion
+AUC006,2026-03-06,VIN001,dealer consignment,physical auction,44,34,20700,19800,900,clean units drew stronger conversion than rough units
+AUC007,2026-06-11,VIN076,rental,fleet lane,20,21,18900,17500,1400,bidding cooled after high-mileage announcements
+AUC008,2026-02-02,VIN051,off-lease,online auction,26,19,22300,24100,-1800,dealer-to-dealer activity supported retail asks
+AUC009,2026-02-03,VIN091,off-lease,online auction,24,21,31400,27100,4300,clean units drew stronger conversion than rough units
+AUC010,2026-02-27,VIN026,fleet,online auction,12,34,31900,30400,1500,late-model SUVs carried premium bids
+AUC011,2026-03-19,VIN087,off-lease,physical auction,48,8,32300,31800,500,clean units drew stronger conversion than rough units
+AUC012,2026-02-02,VIN031,repo,physical auction,20,5,33000,31400,1600,late-model SUVs carried premium bids
+AUC013,2026-04-14,VIN005,off-lease,fleet lane,26,8,19800,15200,4600,bidding cooled after high-mileage announcements
+AUC014,2026-02-13,VIN028,dealer consignment,dealer-to-dealer,37,39,38700,35900,2800,dealer-to-dealer activity supported retail asks
+AUC015,2026-02-12,VIN004,rental,online auction,21,16,16300,16400,-100,bidding cooled after high-mileage announcements
+AUC016,2026-01-24,VIN007,repo,dealer-to-dealer,11,17,20000,20100,-100,clean units drew stronger conversion than rough units
+AUC017,2026-05-02,VIN013,off-lease,dealer-to-dealer,17,26,17200,17200,0,clean units drew stronger conversion than rough units
+AUC018,2026-04-19,VIN021,off-lease,dealer-to-dealer,19,31,26600,27500,-900,late-model SUVs carried premium bids
+AUC019,2026-05-09,VIN039,fleet,physical auction,48,35,36800,38800,-2000,late-model SUVs carried premium bids
+AUC020,2026-04-06,VIN085,rental,fleet lane,38,12,26400,26000,400,late-model SUVs carried premium bids
+AUC021,2026-06-14,VIN091,fleet,online auction,34,32,25500,27100,-1600,dealer-to-dealer activity supported retail asks
+AUC022,2026-03-22,VIN075,fleet,fleet lane,26,38,23100,22600,500,dealer-to-dealer activity supported retail asks
+AUC023,2026-01-28,VIN001,off-lease,physical auction,38,17,19200,19800,-600,late-model SUVs carried premium bids
+AUC024,2026-05-13,VIN064,dealer consignment,fleet lane,35,25,30700,30800,-100,bidding cooled after high-mileage announcements
+AUC025,2026-04-23,VIN019,off-lease,physical auction,8,27,19500,22400,-2900,online lane showed wider price dispersion
+AUC026,2026-05-19,VIN035,dealer consignment,online auction,25,16,43200,45700,-2500,clean units drew stronger conversion than rough units
+AUC027,2026-05-12,VIN056,fleet,fleet lane,15,39,39100,35300,3800,dealer-to-dealer activity supported retail asks
+AUC028,2026-05-13,VIN039,rental,physical auction,24,13,39400,38800,600,bidding cooled after high-mileage announcements
+AUC029,2026-03-09,VIN030,dealer consignment,physical auction,45,30,49300,50600,-1300,clean units drew stronger conversion than rough units
+AUC030,2026-06-13,VIN016,repo,online auction,22,4,20400,19600,800,dealer-to-dealer activity supported retail asks
+AUC031,2026-03-17,VIN027,fleet,physical auction,32,22,38900,37900,1000,late-model SUVs carried premium bids
+AUC032,2026-01-04,VIN069,fleet,dealer-to-dealer,43,25,47200,47900,-700,bidding cooled after high-mileage announcements
+AUC033,2026-06-12,VIN046,dealer consignment,online auction,43,13,46100,43400,2700,dealer-to-dealer activity supported retail asks
+AUC034,2026-06-21,VIN009,fleet,dealer-to-dealer,28,18,13900,14500,-600,bidding cooled after high-mileage announcements
+AUC035,2026-03-15,VIN069,off-lease,dealer-to-dealer,47,30,45700,47900,-2200,bidding cooled after high-mileage announcements
+AUC036,2026-02-27,VIN009,repo,dealer-to-dealer,43,10,14700,14500,200,online lane showed wider price dispersion
+AUC037,2026-06-12,VIN021,repo,dealer-to-dealer,11,27,26300,27500,-1200,online lane showed wider price dispersion
+AUC038,2026-06-08,VIN046,fleet,online auction,26,17,44400,43400,1000,dealer-to-dealer activity supported retail asks
+AUC039,2026-01-16,VIN054,rental,fleet lane,25,28,21800,20100,1700,bidding cooled after high-mileage announcements
+AUC040,2026-04-26,VIN040,rental,fleet lane,31,27,55800,53600,2200,online lane showed wider price dispersion
+AUC041,2026-02-06,VIN089,dealer consignment,dealer-to-dealer,40,24,39800,39200,600,late-model SUVs carried premium bids
+AUC042,2026-02-19,VIN037,dealer consignment,physical auction,8,20,39700,40000,-300,online lane showed wider price dispersion
+AUC043,2026-04-20,VIN077,repo,fleet lane,35,9,21700,18400,3300,online lane showed wider price dispersion
+AUC044,2026-05-02,VIN068,repo,dealer-to-dealer,36,4,39500,38600,900,dealer-to-dealer activity supported retail asks
+AUC045,2026-04-06,VIN069,off-lease,dealer-to-dealer,33,17,46400,47900,-1500,online lane showed wider price dispersion
+AUC046,2026-01-24,VIN069,fleet,dealer-to-dealer,47,14,46100,47900,-1800,clean units drew stronger conversion than rough units
+AUC047,2026-04-23,VIN066,rental,online auction,9,14,33800,35600,-1800,clean units drew stronger conversion than rough units
+AUC048,2026-04-21,VIN094,off-lease,dealer-to-dealer,26,34,34900,34700,200,online lane showed wider price dispersion
+AUC049,2026-05-11,VIN014,fleet,fleet lane,29,25,17900,18200,-300,clean units drew stronger conversion than rough units
+AUC050,2026-04-10,VIN001,rental,physical auction,17,23,19500,19800,-300,late-model SUVs carried premium bids
+AUC051,2026-02-01,VIN072,off-lease,online auction,16,7,36000,37400,-1400,late-model SUVs carried premium bids
+AUC052,2026-01-07,VIN030,dealer consignment,physical auction,45,22,51900,50600,1300,bidding cooled after high-mileage announcements
+AUC053,2026-02-16,VIN034,rental,physical auction,8,15,25100,29600,-4500,dealer-to-dealer activity supported retail asks
+AUC054,2026-02-04,VIN080,repo,online auction,43,31,31800,29200,2600,late-model SUVs carried premium bids
+AUC055,2026-02-13,VIN025,rental,physical auction,42,33,37400,38900,-1500,online lane showed wider price dispersion
+AUC056,2026-05-01,VIN073,dealer consignment,fleet lane,47,13,36600,35200,1400,late-model SUVs carried premium bids
+AUC057,2026-05-06,VIN056,off-lease,fleet lane,22,5,35700,35300,400,clean units drew stronger conversion than rough units
+AUC058,2026-02-26,VIN006,repo,fleet lane,15,32,17500,16500,1000,clean units drew stronger conversion than rough units
+AUC059,2026-03-23,VIN084,dealer consignment,physical auction,13,33,28300,28600,-300,clean units drew stronger conversion than rough units
+AUC060,2026-01-20,VIN035,rental,online auction,42,10,45000,45700,-700,bidding cooled after high-mileage announcements
+AUC061,2026-03-28,VIN041,rental,fleet lane,37,33,41800,42900,-1100,online lane showed wider price dispersion
+AUC062,2026-03-27,VIN053,dealer consignment,fleet lane,40,18,25300,26100,-800,online lane showed wider price dispersion
+AUC063,2026-03-25,VIN043,dealer consignment,online auction,11,39,31000,31900,-900,online lane showed wider price dispersion
+AUC064,2026-01-11,VIN067,rental,dealer-to-dealer,37,27,25900,28600,-2700,online lane showed wider price dispersion
+AUC065,2026-04-08,VIN075,dealer consignment,fleet lane,48,5,22000,22600,-600,bidding cooled after high-mileage announcements
+AUC066,2026-06-04,VIN045,rental,dealer-to-dealer,46,31,25700,24900,800,clean units drew stronger conversion than rough units
+AUC067,2026-06-21,VIN043,off-lease,online auction,30,22,35100,31900,3200,dealer-to-dealer activity supported retail asks
+AUC068,2026-04-27,VIN013,dealer consignment,dealer-to-dealer,26,6,14800,17200,-2400,dealer-to-dealer activity supported retail asks
+AUC069,2026-04-19,VIN015,rental,fleet lane,28,34,24000,24100,-100,bidding cooled after high-mileage announcements
+AUC070,2026-06-07,VIN016,repo,online auction,12,20,19900,19600,300,late-model SUVs carried premium bids
+AUC071,2026-03-23,VIN059,rental,online auction,40,10,38500,35000,3500,online lane showed wider price dispersion
+AUC072,2026-02-23,VIN037,dealer consignment,physical auction,29,33,40600,40000,600,online lane showed wider price dispersion
+AUC073,2026-02-13,VIN057,off-lease,online auction,33,24,34800,37600,-2800,clean units drew stronger conversion than rough units
+AUC074,2026-01-21,VIN079,dealer consignment,online auction,43,3,20000,20000,0,online lane showed wider price dispersion
+AUC075,2026-02-25,VIN034,rental,physical auction,40,15,29400,29600,-200,online lane showed wider price dispersion
+AUC076,2026-02-21,VIN007,dealer consignment,dealer-to-dealer,30,38,22800,20100,2700,dealer-to-dealer activity supported retail asks
+AUC077,2026-01-13,VIN081,dealer consignment,fleet lane,28,7,22500,24600,-2100,online lane showed wider price dispersion
+AUC078,2026-04-02,VIN038,repo,physical auction,25,27,25500,27900,-2400,dealer-to-dealer activity supported retail asks
+AUC079,2026-04-14,VIN034,rental,physical auction,20,35,29200,29600,-400,clean units drew stronger conversion than rough units
+AUC080,2026-06-27,VIN079,dealer consignment,online auction,22,31,18400,20000,-1600,dealer-to-dealer activity supported retail asks
+AUC081,2026-06-08,VIN063,repo,dealer-to-dealer,34,16,29600,30900,-1300,online lane showed wider price dispersion
+AUC082,2026-04-13,VIN038,off-lease,physical auction,21,33,28000,27900,100,late-model SUVs carried premium bids
+AUC083,2026-06-19,VIN060,fleet,physical auction,28,20,30800,30600,200,dealer-to-dealer activity supported retail asks
+AUC084,2026-01-03,VIN041,off-lease,fleet lane,29,4,40300,42900,-2600,late-model SUVs carried premium bids
+AUC085,2026-05-07,VIN094,rental,dealer-to-dealer,35,7,35400,34700,700,clean units drew stronger conversion than rough units
+AUC086,2026-03-05,VIN022,fleet,fleet lane,34,28,26700,25400,1300,late-model SUVs carried premium bids
+AUC087,2026-02-24,VIN079,dealer consignment,online auction,10,14,20700,20000,700,online lane showed wider price dispersion
+AUC088,2026-04-18,VIN076,off-lease,fleet lane,21,31,19600,17500,2100,late-model SUVs carried premium bids
+AUC089,2026-02-08,VIN004,rental,online auction,41,33,14100,16400,-2300,online lane showed wider price dispersion
+AUC090,2026-06-21,VIN074,dealer consignment,dealer-to-dealer,45,30,33200,32400,800,clean units drew stronger conversion than rough units
+AUC091,2026-05-19,VIN046,dealer consignment,online auction,10,22,42100,43400,-1300,dealer-to-dealer activity supported retail asks
+AUC092,2026-06-03,VIN043,repo,online auction,22,32,32700,31900,800,bidding cooled after high-mileage announcements
+AUC093,2026-06-25,VIN015,repo,fleet lane,25,35,24900,24100,800,dealer-to-dealer activity supported retail asks
+AUC094,2026-03-16,VIN081,repo,fleet lane,28,6,26600,24600,2000,late-model SUVs carried premium bids
+AUC095,2026-02-17,VIN045,fleet,dealer-to-dealer,32,11,25600,24900,700,bidding cooled after high-mileage announcements
+AUC096,2026-05-16,VIN096,fleet,online auction,10,14,20400,22500,-2100,clean units drew stronger conversion than rough units
+AUC097,2026-05-26,VIN006,repo,fleet lane,10,18,19200,16500,2700,online lane showed wider price dispersion
+AUC098,2026-03-20,VIN024,dealer consignment,physical auction,23,30,27600,27300,300,late-model SUVs carried premium bids
+AUC099,2026-06-26,VIN046,rental,online auction,40,15,43500,43400,100,clean units drew stronger conversion than rough units
+AUC100,2026-02-03,VIN019,dealer consignment,physical auction,44,25,21000,22400,-1400,online lane showed wider price dispersion
+AUC101,2026-02-19,VIN093,off-lease,dealer-to-dealer,24,13,35100,37100,-2000,dealer-to-dealer activity supported retail asks
+AUC102,2026-06-12,VIN015,off-lease,fleet lane,43,16,26400,24100,2300,late-model SUVs carried premium bids
+AUC103,2026-04-06,VIN005,fleet,fleet lane,10,38,16200,15200,1000,clean units drew stronger conversion than rough units
+AUC104,2026-01-16,VIN055,repo,fleet lane,19,35,19400,19600,-200,online lane showed wider price dispersion
+AUC105,2026-04-16,VIN055,repo,fleet lane,36,24,19200,19600,-400,late-model SUVs carried premium bids
+AUC106,2026-01-08,VIN047,fleet,fleet lane,25,6,40000,40900,-900,dealer-to-dealer activity supported retail asks
+AUC107,2026-02-09,VIN085,rental,fleet lane,42,31,25500,26000,-500,bidding cooled after high-mileage announcements
+AUC108,2026-06-12,VIN062,off-lease,physical auction,18,22,38000,35500,2500,late-model SUVs carried premium bids
+AUC109,2026-06-22,VIN029,rental,online auction,34,10,37700,39100,-1400,dealer-to-dealer activity supported retail asks
+AUC110,2026-02-28,VIN092,repo,dealer-to-dealer,29,17,33600,35100,-1500,bidding cooled after high-mileage announcements
+AUC111,2026-03-20,VIN020,rental,fleet lane,31,20,22800,24600,-1800,clean units drew stronger conversion than rough units
+AUC112,2026-06-24,VIN066,rental,online auction,31,17,36200,35600,600,bidding cooled after high-mileage announcements
+AUC113,2026-02-23,VIN037,rental,physical auction,36,6,37800,40000,-2200,late-model SUVs carried premium bids
+AUC114,2026-05-02,VIN065,repo,dealer-to-dealer,40,33,36000,32500,3500,online lane showed wider price dispersion
+AUC115,2026-04-28,VIN021,off-lease,dealer-to-dealer,48,34,30200,27500,2700,online lane showed wider price dispersion
+AUC116,2026-01-09,VIN060,dealer consignment,physical auction,45,30,31700,30600,1100,clean units drew stronger conversion than rough units
+AUC117,2026-02-22,VIN055,fleet,fleet lane,8,26,19100,19600,-500,bidding cooled after high-mileage announcements
+AUC118,2026-02-07,VIN067,dealer consignment,dealer-to-dealer,8,37,26900,28600,-1700,bidding cooled after high-mileage announcements
+AUC119,2026-03-25,VIN018,fleet,dealer-to-dealer,34,19,31400,26200,5200,dealer-to-dealer activity supported retail asks
+AUC120,2026-05-11,VIN080,fleet,online auction,19,27,29000,29200,-200,bidding cooled after high-mileage announcements
+AUC121,2026-06-12,VIN078,off-lease,online auction,33,3,22300,23900,-1600,bidding cooled after high-mileage announcements
+AUC122,2026-05-14,VIN038,off-lease,physical auction,18,25,28800,27900,900,dealer-to-dealer activity supported retail asks
+AUC123,2026-01-28,VIN081,rental,fleet lane,13,17,23600,24600,-1000,dealer-to-dealer activity supported retail asks
+AUC124,2026-06-21,VIN076,dealer consignment,fleet lane,41,32,19700,17500,2200,dealer-to-dealer activity supported retail asks
+AUC125,2026-03-23,VIN015,off-lease,fleet lane,8,38,22800,24100,-1300,late-model SUVs carried premium bids
+AUC126,2026-02-18,VIN012,rental,physical auction,30,38,17300,16200,1100,clean units drew stronger conversion than rough units
+AUC127,2026-04-10,VIN080,off-lease,online auction,11,17,31100,29200,1900,dealer-to-dealer activity supported retail asks
+AUC128,2026-03-28,VIN070,fleet,online auction,42,19,20000,22200,-2200,clean units drew stronger conversion than rough units
+AUC129,2026-03-19,VIN018,off-lease,dealer-to-dealer,16,35,27900,26200,1700,dealer-to-dealer activity supported retail asks
+AUC130,2026-04-08,VIN063,rental,dealer-to-dealer,39,3,33100,30900,2200,late-model SUVs carried premium bids
+AUC131,2026-04-08,VIN091,rental,online auction,16,7,31000,27100,3900,online lane showed wider price dispersion
+AUC132,2026-05-14,VIN075,rental,fleet lane,48,35,27700,22600,5100,clean units drew stronger conversion than rough units
+AUC133,2026-02-26,VIN089,repo,dealer-to-dealer,43,21,37900,39200,-1300,late-model SUVs carried premium bids
+AUC134,2026-05-23,VIN068,rental,dealer-to-dealer,30,5,37500,38600,-1100,late-model SUVs carried premium bids
+AUC135,2026-02-07,VIN010,repo,dealer-to-dealer,20,15,15500,15700,-200,clean units drew stronger conversion than rough units
+AUC136,2026-04-04,VIN068,dealer consignment,dealer-to-dealer,20,26,37700,38600,-900,clean units drew stronger conversion than rough units
+AUC137,2026-04-14,VIN090,rental,dealer-to-dealer,9,39,29900,28000,1900,bidding cooled after high-mileage announcements
+AUC138,2026-01-03,VIN073,dealer consignment,fleet lane,36,4,34800,35200,-400,dealer-to-dealer activity supported retail asks
+AUC139,2026-03-02,VIN053,off-lease,fleet lane,47,14,29600,26100,3500,dealer-to-dealer activity supported retail asks
+AUC140,2026-04-25,VIN091,fleet,online auction,39,33,25000,27100,-2100,bidding cooled after high-mileage announcements
+AUC141,2026-03-12,VIN023,off-lease,dealer-to-dealer,21,25,20700,23500,-2800,clean units drew stronger conversion than rough units
+AUC142,2026-05-03,VIN064,rental,fleet lane,29,17,31800,30800,1000,dealer-to-dealer activity supported retail asks
+AUC143,2026-02-12,VIN013,dealer consignment,dealer-to-dealer,23,35,18500,17200,1300,dealer-to-dealer activity supported retail asks
+AUC144,2026-02-04,VIN005,rental,fleet lane,36,32,15200,15200,0,late-model SUVs carried premium bids
+AUC145,2026-05-14,VIN037,off-lease,physical auction,12,11,39600,40000,-400,online lane showed wider price dispersion
+AUC146,2026-06-08,VIN017,repo,dealer-to-dealer,31,6,32100,31700,400,dealer-to-dealer activity supported retail asks
+AUC147,2026-03-02,VIN051,repo,online auction,38,7,24600,24100,500,online lane showed wider price dispersion
+AUC148,2026-01-17,VIN076,rental,fleet lane,28,24,13900,17500,-3600,online lane showed wider price dispersion
+AUC149,2026-02-18,VIN085,repo,fleet lane,22,31,27000,26000,1000,bidding cooled after high-mileage announcements
+AUC150,2026-01-04,VIN023,dealer consignment,dealer-to-dealer,29,17,23800,23500,300,late-model SUVs carried premium bids
+AUC151,2026-02-22,VIN048,fleet,physical auction,35,9,46200,46500,-300,clean units drew stronger conversion than rough units
+AUC152,2026-01-06,VIN045,repo,dealer-to-dealer,31,29,23700,24900,-1200,online lane showed wider price dispersion
+AUC153,2026-06-25,VIN093,off-lease,dealer-to-dealer,28,16,38300,37100,1200,clean units drew stronger conversion than rough units
+AUC154,2026-06-04,VIN039,rental,physical auction,25,9,40900,38800,2100,bidding cooled after high-mileage announcements
+AUC155,2026-04-02,VIN080,fleet,online auction,34,34,29300,29200,100,clean units drew stronger conversion than rough units
+AUC156,2026-02-27,VIN040,rental,fleet lane,47,21,52900,53600,-700,dealer-to-dealer activity supported retail asks
+AUC157,2026-01-16,VIN083,off-lease,fleet lane,38,24,27500,28300,-800,bidding cooled after high-mileage announcements
+AUC158,2026-02-27,VIN039,off-lease,physical auction,26,6,38800,38800,0,clean units drew stronger conversion than rough units
+AUC159,2026-05-10,VIN002,rental,online auction,39,14,10600,12900,-2300,bidding cooled after high-mileage announcements
+AUC160,2026-06-04,VIN019,dealer consignment,physical auction,11,18,22100,22400,-300,clean units drew stronger conversion than rough units

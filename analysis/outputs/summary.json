@@ -1,0 +1,13 @@
+{
+  "vehicle_count": 96,
+  "market_months": 6,
+  "quality_checks": 120,
+  "auction_observations": 160,
+  "avg_retention_pct": 59.1,
+  "avg_sale_rate": 59.0,
+  "avg_quality_score": 87.5,
+  "top_vehicle": "VIN039",
+  "top_vehicle_label": "2021 Lexus RX",
+  "top_queue_score": 50.3,
+  "highest_risk_segment": "Midsize SUV"
+}

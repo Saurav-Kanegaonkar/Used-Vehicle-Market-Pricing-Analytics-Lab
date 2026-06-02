@@ -1,17 +1,37 @@
--- Priority queue foundation
-select
-  entity_id,
-  avg(risk_score) as avg_risk_score,
-  avg(quality_score) as avg_quality_score,
-  sum(value_pool) as value_pool
-from daily_metrics
-group by 1
-order by avg_risk_score desc;
+-- Used vehicle pricing analyst checks
 
--- Action readiness
+-- 1. Segment trend and auction conversion watch.
 select
-  action_type,
-  avg(expected_lift_pct) as expected_lift,
-  avg(effort_hours) as effort_hours
-from recommended_actions
-group by 1;
+  segment,
+  avg(retention_pct) as avg_retention_pct,
+  avg(auction_sale_rate) as avg_auction_sale_rate,
+  avg(days_supply) as avg_days_supply
+from vehicle_market_records
+group by 1
+order by avg_auction_sale_rate asc;
+
+-- 2. Vehicle records where published value may need review.
+select
+  vehicle_id,
+  year,
+  make,
+  model,
+  region,
+  valuation_gap,
+  price_to_market,
+  quality_score,
+  analyst_action
+from pricing_review_queue
+where abs(valuation_gap) > 2500
+   or price_to_market > 1.06
+   or quality_score < 78
+order by queue_score desc;
+
+-- 3. Data quality exceptions by source system.
+select
+  source_system,
+  issue_type,
+  count(*) as issue_count
+from data_quality_checks
+group by 1, 2
+order by issue_count desc;

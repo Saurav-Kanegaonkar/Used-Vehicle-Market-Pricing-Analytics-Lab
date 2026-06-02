@@ -2,14 +2,15 @@
 
 ## What I analyzed
 
-I joined 5,040 daily metric rows, 760 source events, and 220 action candidates for used vehicle market analytics, pricing pattern detection, auction activity, data accuracy, and vehicle attribute research.
+I generated 96 synthetic vehicle records, 160 auction observations, and 120 data quality checks for a used-vehicle pricing analyst workflow.
 
 ## Findings
 
-- The highest-priority vehicle listing is VEH011 with a priority score of 103.24.
-- The top queue combines 50.5 average risk with 80.7 quality score and $920,862 estimated impact.
-- The strongest use case is turning repeated stakeholder questions into a ranked operating digest.
+- The highest-priority vehicle is VIN039, a 2021 Lexus RX Touring, with a queue score of 50.3.
+- The portfolio average retention is 59.1 percent, while the average auction sale rate is 59.0 percent.
+- Midsize SUV carries the clearest review signal because quality, price-to-market, or conversion indicators show analyst attention is needed.
+- The average data quality score is 87.5, which makes source validation visible before a value is published.
 
 ## Recommendation
 
-Prioritize the top queue before scaling more dashboards. The project should help leaders decide which vehicle listing risks need action, validation, or monitoring.
+Use the pricing review queue to decide which vehicles need attribute validation, comparable-set review, or auction trend monitoring before the next market readout.

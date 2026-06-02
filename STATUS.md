@@ -2,6 +2,6 @@
 
 - Project: Used Vehicle Market Pricing Analytics Lab
 - GitHub: https://github.com/Saurav-Kanegaonkar/Used-Vehicle-Market-Pricing-Analytics-Lab
-- Status: complete
+- Status: upgraded through the Portfolio Artifact Upgrade Workflow
 - Resume Link Ready: Yes
-- Last update: Created to locked pipeline standards with multiple data sources, analysis artifacts, scripts, screenshot, and distinct artifact framing.
+- Last update: Rebuilt as a multi-surface used-vehicle pricing analyst workbench with generated data, transparent residual logic, auction observation, data quality review, screenshots, and role-specific README.

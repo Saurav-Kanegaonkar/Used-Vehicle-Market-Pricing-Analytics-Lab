@@ -5,49 +5,104 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Used Vehicle Market Pricing Analytics Lab</title>
   <link rel="stylesheet" href="src/styles.css">
+  <script src="src/app.js" defer></script>
 </head>
-<body style="--accent:#7c3aed;--bg:#f7f2ff">
+<body>
   <main class="shell">
     <header class="hero">
-      <div>
-        <p class="eyebrow">Experiment Lab / used vehicle market analytics, pricing pattern detection, auction activity, data accuracy, and vehicle attribute research</p>
+      <div class="hero-copy">
+        <p class="eyebrow">Automotive market analytics</p>
         <h1>Used Vehicle Market Pricing Analytics Lab</h1>
+        <p class="hero-text">A pricing analyst workbench for turning vehicle attributes, auction behavior, comparable values, and source quality checks into a weekly market readout.</p>
       </div>
-      <aside>
-        <b>Purpose</b>
-        <span>Turn messy vehicle listing-level signals into a ranked operating artifact with recommendations a stakeholder can act on.</span>
-      </aside>
+      <section class="hero-panel" aria-label="Portfolio summary" id="summaryPanel"></section>
     </header>
-    <section class="metrics">
-      <article><span>Modeled rows</span><strong>6.0K+</strong><em>source-style</em></article>
-      <article><span>Ranked queue</span><strong>25</strong><em>vehicle listings</em></article>
-      <article><span>Action pool</span><strong>220</strong><em>candidates</em></article>
-      <article><span>Review time</span><strong>-6 hrs</strong><em>weekly</em></article>
+
+    <nav class="tabs" aria-label="Workbench views">
+      <button class="tab active" type="button" data-view="marketView">Market pulse</button>
+      <button class="tab" type="button" data-view="pricingView">Pricing review</button>
+      <button class="tab" type="button" data-view="qualityView">Data quality</button>
+    </nav>
+
+    <section class="filters" aria-label="Workbench filters">
+      <label for="segmentFilter">Segment</label>
+      <select id="segmentFilter"></select>
+      <label for="regionFilter">Region</label>
+      <select id="regionFilter"></select>
     </section>
-    <section class="main-grid">
-      <article class="panel lead">
-        <p class="eyebrow">Hypothesis</p>
-        <h2>Priority queue</h2>
-        <table>
-          <thead><tr><th>vehicle listing</th><th>Signal</th><th>Risk</th><th>Next move</th></tr></thead>
-          <tbody>
-            <tr><td>Segment A</td><td>Power risk</td><td>High</td><td>Escalate with source check</td></tr>
-            <tr><td>Segment B</td><td>Experiment readout</td><td>Medium</td><td>Test with clear owner</td></tr>
-            <tr><td>Segment C</td><td>Quality gap</td><td>Watch</td><td>Document metric definition</td></tr>
-          </tbody>
-        </table>
-      </article>
-      <article class="panel narrative">
-        <p class="eyebrow">What the analysis says</p>
-        <h2>Recommendations over screenshots</h2>
-        <p>The artifact is built around decisions, not dashboard decoration: each source table feeds a ranked queue, and each queue item resolves into a recommendation.</p>
-        <p>The strongest opportunities appear where performance upside, measurement quality, and operating readiness overlap.</p>
-      </article>
+
+    <section class="view active" id="marketView" aria-label="Market pulse cockpit">
+      <div class="section-head">
+        <p class="eyebrow">Surface 01</p>
+        <h2>Market pulse cockpit</h2>
+      </div>
+      <section class="metric-grid" id="metricGrid"></section>
+      <section class="split-grid">
+        <article class="panel">
+          <div class="panel-head">
+            <h3>Segment trend watch</h3>
+            <span id="trendLabel"></span>
+          </div>
+          <div class="bar-list" id="segmentBars"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-head">
+            <h3>Latest month movements</h3>
+            <span>retention and conversion</span>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>Segment</th>
+                <th>Retention</th>
+                <th>Sale rate</th>
+                <th>Days supply</th>
+              </tr>
+            </thead>
+            <tbody id="trendTable"></tbody>
+          </table>
+        </article>
+      </section>
     </section>
-    <section class="recommendations">
-      <article><b>01</b><h3>Validate</h3><p>Confirm source definitions before scaling the insight into recurring reporting.</p></article>
-      <article><b>02</b><h3>Prioritize</h3><p>Move the highest-value vehicle listing segment into the next operating review.</p></article>
-      <article><b>03</b><h3>Automate</h3><p>Convert the queue into a stakeholder-ready digest for repeated decisions.</p></article>
+
+    <section class="view" id="pricingView" aria-label="Vehicle pricing review queue">
+      <div class="section-head">
+        <p class="eyebrow">Surface 02</p>
+        <h2>Vehicle pricing review queue</h2>
+      </div>
+      <section class="queue-layout">
+        <article class="panel lead-panel">
+          <div class="panel-head">
+            <h3>Ranked analyst queue</h3>
+            <span id="queueCount"></span>
+          </div>
+          <div class="queue-list" id="queueList"></div>
+        </article>
+        <aside class="panel detail-panel" id="vehicleDetail"></aside>
+      </section>
+    </section>
+
+    <section class="view" id="qualityView" aria-label="Data quality and auction observer">
+      <div class="section-head">
+        <p class="eyebrow">Surface 03</p>
+        <h2>Data quality and auction observer</h2>
+      </div>
+      <section class="split-grid quality-split">
+        <article class="panel">
+          <div class="panel-head">
+            <h3>Source exception mix</h3>
+            <span id="qualityCount"></span>
+          </div>
+          <div class="issue-list" id="qualityList"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-head">
+            <h3>Auction observation notes</h3>
+            <span id="auctionCount"></span>
+          </div>
+          <div class="auction-list" id="auctionList"></div>
+        </article>
+      </section>
     </section>
   </main>
 </body>
